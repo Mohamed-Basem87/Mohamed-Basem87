@@ -8,7 +8,7 @@ Three things worth opening.
 
 - [loki-freelance-assistant](https://github.com/Mohamed-Basem87/loki-freelance-assistant) ingests freelance job posts from marketplaces and chat channels, classifies them and publishes approved jobs to a Redis stream.
 - [Sales-Salesperson-Ranking-Analysis-Dashboard](https://github.com/Mohamed-Basem87/Sales-Salesperson-Ranking-Analysis-Dashboard) is a Power BI star schema over 52,560 orders and $17.9M in revenue.
-- [Covid-Market-Impact](https://github.com/Mohamed-Basem87/Covid-Market-Impact) is a six-page report on 20 companies from 2018 to 2022, built on 81 DAX measures.
+- [Covid-Market-Impact](https://github.com/Mohamed-Basem87/Covid-Market-Impact) is a seven-page report on 20 companies from 2018 to 2022.
 
 Freelance profiles on [Mostaql](https://mostaql.com/u/MohamedBasem2), [Nafezly](https://nafezly.com/u/MohamedBasem), [Kafiil](https://kafiil.com/u/mohamedbasem3) and [Freelancer](https://www.freelancer.com/u/MohamedBasem1).
 
