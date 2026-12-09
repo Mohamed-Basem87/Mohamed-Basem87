@@ -2,7 +2,7 @@
 
 Data engineering and AI automation. Based in Egypt.
 
-I build Python services that ingest, classify and store data, then the dashboards and automation that use it. Most of my work runs on Postgres, Redis and Docker.
+I build Python services that ingest, classify and store data, then the dashboards and automation that use it. Most of my work runs on Postgres, Redis and Docker. I also build Power BI reports from star schemas, with DAX measures and Power Query cleaning.
 
 Three things worth opening.
 
@@ -12,4 +12,4 @@ Three things worth opening.
 
 Freelance profiles on [Mostaql](https://mostaql.com/u/MohamedBasem2), [Nafezly](https://nafezly.com/u/MohamedBasem), [Kafiil](https://kafiil.com/u/mohamedbasem3) and [Freelancer](https://www.freelancer.com/u/MohamedBasem1).
 
-Reach me at mohamedbasem518@gmail.com
+Portfolio at [portfolio-indol-seven-fzrr7bstf5.vercel.app](https://portfolio-indol-seven-fzrr7bstf5.vercel.app). Reach me at mohamedbasem518@gmail.com
